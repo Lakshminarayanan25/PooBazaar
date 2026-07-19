@@ -9,7 +9,7 @@ import { formatINR, formatDate } from '@/lib/utils'
 import { CollectionWithItems } from '@/types'
 import { useState } from 'react'
 import { X, Loader2 } from 'lucide-react'
-import { format, subDays, parseISO } from 'date-fns'
+import { format, subDays } from 'date-fns'
 
 function StatusBadge({ isPaid }: { isPaid: boolean }) {
   return isPaid ? (

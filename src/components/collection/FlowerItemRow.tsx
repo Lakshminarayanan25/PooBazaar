@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { UseFormRegister, UseFormSetValue, UseFormWatch } from 'react-hook-form'
 import { Trash2 } from 'lucide-react'
 import { Flower, FlowerPrice } from '@/types'
-import { formatINR, combineWeight, splitWeight } from '@/lib/utils'
+import { formatINR, combineWeight } from '@/lib/utils'
 
 interface CollectionFormData {
   items: {
@@ -11,7 +11,7 @@ interface CollectionFormData {
     g: number
     price_per_kg: number
   }[]
-  notes: string
+  notes?: string
 }
 
 interface Props {

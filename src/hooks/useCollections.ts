@@ -1,7 +1,7 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { supabase } from '@/lib/supabase'
 import { queryKeys } from '@/lib/queryKeys'
-import { Collection, CollectionItem, CollectionWithItems } from '@/types'
+import { Collection, CollectionWithItems } from '@/types'
 
 export function useCollectionsByDate(date: string) {
   return useQuery<CollectionWithItems[]>({
