@@ -79,7 +79,7 @@ export function CustomerDetailPage() {
 
       {/* Stats */}
       <div className='grid grid-cols-2 gap-3'>
-        <div className='bg-orange-50 rounded-2xl p-4'>
+        <div className='bg-teal/10 rounded-2xl p-4'>
           <p className='text-xs text-gray-500 mb-1'>Total Earned</p>
           <p className='text-lg font-bold text-gray-900'>{formatINR(totalEarned)}</p>
         </div>
@@ -174,7 +174,7 @@ export function CustomerDetailPage() {
             {collections.slice(0, 20).map(col => (
               <div
                 key={col.id}
-                className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-orange-50'
+                className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-teal/10'
                 onClick={() => setSelectedCollection(col)}
               >
                 <div>

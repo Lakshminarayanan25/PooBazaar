@@ -84,7 +84,7 @@ export function CustomersPage() {
           {customers.map(c => (
             <div
               key={c.id}
-              className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-orange-50 transition-colors'
+              className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-teal/10 transition-colors'
               onClick={() => navigate(`/admin/customers/${c.id}`)}
             >
               <div>

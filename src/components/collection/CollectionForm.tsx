@@ -148,7 +148,7 @@ export function CollectionForm({ initialDate, onSaved }: Props) {
             {customers.map(c => (
               <li
                 key={c.id}
-                className='px-4 py-3 hover:bg-orange-50 cursor-pointer text-sm flex justify-between'
+                className='px-4 py-3 hover:bg-teal/10 cursor-pointer text-sm flex justify-between'
                 onMouseDown={() => selectCustomer(c)}
               >
                 <span className='font-medium'>{c.name}</span>
@@ -198,7 +198,7 @@ export function CollectionForm({ initialDate, onSaved }: Props) {
           </button>
 
           {/* Running total */}
-          <div className='bg-orange-50 rounded-xl px-4 py-3 flex justify-between items-center'>
+          <div className='bg-teal/10 rounded-xl px-4 py-3 flex justify-between items-center'>
             <span className='text-sm font-medium text-gray-700'>Total</span>
             <span className='text-lg font-bold text-brand'>{formatINR(runningTotal)}</span>
           </div>

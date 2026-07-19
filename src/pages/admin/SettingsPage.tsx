@@ -53,7 +53,7 @@ function PricesTab() {
     <div className='space-y-4'>
       <div className='flex items-center justify-between'>
         <p className='text-sm text-gray-500'>Set today's prices for each flower</p>
-        <span className='text-xs font-semibold bg-orange-100 text-brand px-2 py-1 rounded-full'>
+        <span className='text-xs font-semibold bg-teal/20 text-brand px-2 py-1 rounded-full'>
           {pricesSetToday}/{activeFlowers.length} priced
         </span>
       </div>

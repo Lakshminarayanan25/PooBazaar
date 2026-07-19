@@ -29,7 +29,7 @@ export function DashboardPage() {
 
       {/* Stat cards */}
       <div className='grid grid-cols-2 gap-3'>
-        <div className='bg-orange-50 rounded-2xl p-4'>
+        <div className='bg-teal/10 rounded-2xl p-4'>
           <div className='flex items-center gap-2 mb-2'>
             <TrendingUp size={18} className='text-brand' />
             <span className='text-xs font-medium text-gray-500'>Collected Today</span>
@@ -86,7 +86,7 @@ export function DashboardPage() {
             {todayCollections.map(col => (
               <div
                 key={col.id}
-                className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-orange-50 transition-colors'
+                className='flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3 cursor-pointer hover:bg-teal/10 transition-colors'
                 onClick={() => navigate(`/admin/customers/${col.customer_id}`)}
               >
                 <div>
